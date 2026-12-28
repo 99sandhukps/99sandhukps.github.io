@@ -1,3 +1,4 @@
+
 import chai from "@/assets/hi-chai-chai.webp.asset.json";
 import coffee from "@/assets/hi-chai-coffee-cups.webp.asset.json";
 import snacks from "@/assets/hi-chai-snacks.webp.asset.json";
@@ -44,8 +45,8 @@ export const menuSections: MenuSection[] = [
     id: "cold-beverages",
     title: "Cold Beverages",
     blurb: "Refreshing drinks for every mood.",
-    image: coffee.url,
-    imageAlt: "Refreshing cold beverages",
+    image: "/images/hi-chai-cold-beverages.webp",
+    imageAlt: "Hi Chai cold coffee with chocolate drizzle",
     items: [
       { name: "Lemon Fizz", note: "Bright and refreshing lemon drink." },
       { name: "Green Mango Fizz", note: "Tangy green mango cooler." },
@@ -56,8 +57,8 @@ export const menuSections: MenuSection[] = [
     id: "shakes",
     title: "Shakes",
     blurb: "Sweet and fruity shake favourites.",
-    image: coffee.url,
-    imageAlt: "Fruit shakes",
+    image: "/images/hi-chai-shakes.webp",
+    imageAlt: "Hi Chai strawberry, mango and blueberry shakes",
     items: [
       { name: "Strawberry Swirl", note: "Strawberry shake with a smooth finish." },
       { name: "Mango Magic", note: "Sweet and creamy mango shake." },
