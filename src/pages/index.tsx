@@ -1,3 +1,4 @@
+
 import { Link } from "@/components/link";
 import { ArrowRight, Clock, Instagram, MapPin, Phone, Star } from "lucide-react";
 
@@ -71,7 +72,9 @@ export default function Index() {
           </Button>
         </div>
         <div className="mt-10 grid grid-cols-2 gap-4 lg:grid-cols-4">
-          {menuSections.map((s) => (
+          {menuSections.filter((s) =>
+            ["chai", "hot-beverages", "quick-bites", "waffles"].includes(s.id)
+          ).map((s) => (
             <Link
               key={s.id}
               to="/menu"
