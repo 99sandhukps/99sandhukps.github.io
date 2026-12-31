@@ -1,3 +1,4 @@
+
 import { Navigation, Phone } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -11,7 +12,7 @@ export function CtaButtons({ callLabel = "Call to order" }: { callLabel?: string
           <Phone /> {callLabel}
         </a>
       </Button>
-      <Button asChild size="lg" variant="outline" className="h-12 rounded-full px-6 text-base font-semibold">
+      <Button asChild size="lg" variant="outline" className="h-12 rounded-full px-6 text-base font-semibold text-foreground">
         <a href={site.directionsUrl} target="_blank" rel="noreferrer">
           <Navigation /> Get directions
         </a>
