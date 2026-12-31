@@ -80,14 +80,18 @@ export const menuSections: MenuSection[] = [
       { name: "Paneer Pizza Sandwich", note: "A cheesy paneer-packed sandwich." },
     ],
   },
+
   {
     id: "waffles",
     title: "Waffles & Desserts",
-    blurb: "Sweet treats to finish your visit.",
+    blurb: "Fresh waffles served with ice cream and delicious toppings.",
     image: waffle.url,
-    imageAlt: "A waffle dessert with ice cream and sauces",
+    imageAlt: "Round waffles with ice cream, chocolate and pistachio sauces",
     items: [
-      { name: "Waffle Dessert", note: "Served with toppings, sauces, and ice cream." },
+      { name: "Nutella Waffle", note: "Waffle topped with Nutella." },
+      { name: "Pistachio Waffle", note: "Waffle with pistachio sauce and crushed pistachios." },
+      { name: "Biscoff Waffle", note: "Waffle topped with Lotus Biscoff spread." },
     ],
   },
 ];
+
